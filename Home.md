@@ -1,6 +1,7 @@
 Welcome to the lights-camera wiki!
 
 # Team
+
 | Name         | CCID     |
 |--------------|----------|
 | Aemad Qamar  | mqamar1  | 
@@ -9,3 +10,7 @@ Welcome to the lights-camera wiki!
 | Nathan Bui   | minhnha3 |
 | Russell Reid | rpreid   |
 | Victor Kwok  | tinhangv |
+
+# Sections
+
+Meeting Notes
