@@ -13,4 +13,4 @@ Welcome to the lights-camera wiki!
 
 # Sections
 
-- [Meeting Notes](Meeting-Notes)
+- [Meeting-Notes](Meeting-Notes)
