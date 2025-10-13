@@ -1,0 +1,1 @@
+https://github.com/CMPUT301F25lights/lights-camera/wiki/Meeting-Notes
