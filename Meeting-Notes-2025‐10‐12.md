@@ -1,4 +1,3 @@
-[[Meeting Notes|← Back to Meeting Notes]]
 # Meeting Notes — Part 2 Preparation
 
 ## Attendance
