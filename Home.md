@@ -1,1 +1,11 @@
 Welcome to the lights-camera wiki!
+
+# Team
+| Name         | CCID     |
+|--------------|----------|
+| Aemad Qamar  | mqamar1  | 
+| Rajit Shah   | rajit1   |
+| Dane Wong    | dswong1  | 
+| Nathan Bui   | minhnha3 |
+| Russell Reid | rpreid   |
+| Victor Kwok  | tinhangv |
