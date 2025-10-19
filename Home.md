@@ -14,3 +14,4 @@ Welcome to the lights-camera wiki!
 # Sections
 
 - [Meeting-Notes](Meeting-Notes)
+- [Planning Stage Story Board](Planning-Stage-Story-Board)
