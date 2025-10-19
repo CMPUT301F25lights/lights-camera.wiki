@@ -3,3 +3,4 @@
 Here is the list of the meetings:
 
 - [[Meeting Notes/2025-10-12|Oct 12, 2025]]
+- [[Meeting Notes/2025-10-19|Oct 19, 2025]]
