@@ -1,5 +1,5 @@
 * [[Home]]
-* [[CRC Card]]
+* [[CRC Cards |CRC Cards]]
 * [[Meeting Notes]]
   * [[2025-10-12|Oct 12, 2025]]
   * [[2025-10-19|Oct 19, 2025]]
