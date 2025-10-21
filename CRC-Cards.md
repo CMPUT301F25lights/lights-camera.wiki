@@ -6,13 +6,13 @@ N: User
 R: Keep information about the user  
 R: Sign up for events  
 R: Create and edit events  
-C: Events, Waiting List, Events List, Users  
+C: Events, Waiting List, Events List, Users, QR Code, Images  
   
 N: Event  
 R: Keep information about the event  
 R: Generate QR Code  
 R: Select people from waiting list when registration period ends  
-C: User, Waiting List, Lotterize, Admin, Notification  
+C: User, Waiting List, Lotterize, Admin, Notification, QR Code, Images  
   
 N: Admin  
 R: Browse events, profiles and images  
@@ -41,3 +41,11 @@ C: User, Admin, Lotterize, Event
 N: Notification List  
 R: Store list of all notifications received by a user  
 C: Notification  
+
+N: QR Code  
+R: Store QR Code link to event page  
+C: Event, User  
+
+N: Poster
+R: Store image of event Poster
+C: Event, User
