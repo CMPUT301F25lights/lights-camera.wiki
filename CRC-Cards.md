@@ -46,6 +46,6 @@ N: QR Code
 R: Store QR Code link to event page  
 C: Event, User  
 
-N: Poster
-R: Store image of event Poster
-C: Event, User
+N: Poster  
+R: Store image of event Poster  
+C: Event, User  
