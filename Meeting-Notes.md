@@ -7,3 +7,4 @@ Here is the list of the meetings:
 - [[Meeting Notes/2025-10-20|Oct 20, 2025]]
 - [[Meeting Notes/2025-10-24|Oct 24, 2025]]
 - [[Meeting Notes/2025-10-27|Oct 27, 2025]]
+- [[Meeting Notes/2025-11-02|Nov 02, 2025]]
