@@ -7,4 +7,4 @@
   * [[2025-10-27|Oct 27, 2025]]
 
 * [[CRC Cards |CRC Cards]]
-* [[Story Boards|Story Boards]]
+* [[UI Mockup & Story Board|UI Mockup & Story Board]]
