@@ -16,3 +16,4 @@ Welcome to the lights-camera wiki!
 - [Meeting-Notes](Meeting-Notes)
 - [UI Mockup & Story Board](UI-Mockup-&-Story-Board)
 - [CRC Cards](CRC-Cards)
+- [UML Diagram](UML-Diagrams)
