@@ -3,7 +3,7 @@
 **Use dark mode to improve readability.**
 
 # [UI Mockup](https://www.figma.com/design/7UFuJmAkrJeyLgXVDxNcRU/CMPUT301-User-Interface-Mockup--Copy-?node-id=13-53&m=draw)
-<img width="1152" height="1500" alt="UIMOCKUP" src="https://github.com/user-attachments/assets/377842b0-fc95-47dd-a9e1-0c50f7f2f477" />
+<img width="1200" height="1500" alt="UIMOCKUP" src="https://github.com/user-attachments/assets/377842b0-fc95-47dd-a9e1-0c50f7f2f477" />
 
 
 # Planning Stage Story Board
