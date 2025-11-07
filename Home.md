@@ -11,6 +11,8 @@ Welcome to the lights-camera wiki!
 | Russell Reid | rpreid   |
 | Victor Kwok  | tinhangv |
 
+# Java Docs  
+   To see the java docs navigate to the "doc" folder, and it should be the <insert name of file> file.
 # Sections
 
 - [Meeting-Notes](Meeting-Notes)
