@@ -8,7 +8,7 @@
   * [[2025-11-02|Nov 02, 2025]]
   * [[2025-11-06|Nov 06, 2025]]
   * [[2025-11-09|Nov 09, 2025]]
-
+  * [[2025-11-23|Nov 23, 2025]]
 
 * [[CRC Cards |CRC Cards]]
 * [[UI Mockup & Story Board|UI Mockup & Story Board]]
