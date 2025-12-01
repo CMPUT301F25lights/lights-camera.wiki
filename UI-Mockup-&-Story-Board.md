@@ -3,15 +3,13 @@
 **Use dark mode to improve readability.**
 
 # [UI Mockup](https://www.figma.com/design/7UFuJmAkrJeyLgXVDxNcRU/CMPUT301-User-Interface-Mockup--Copy-?node-id=13-53&m=draw)
-![CMPUT301 User Interface Mockup (Copy)](https://github.com/user-attachments/assets/3d3868e8-9a31-48ef-8344-42e8f2921900)
-
+![CMPUT301 User Interface Mockup (Copy)](https://github.com/user-attachments/assets/65a46254-dd14-47b8-b632-09178ea3ec94)
 
 # Planning Stage Story Board
-<img width="1152" height="720" alt="CMPUT301 User Interface Mockup" src="https://github.com/user-attachments/assets/3c22947b-6811-4bf8-b96c-7d50b361f181" />
+<img width="1152" height="900" alt="CMPUT301 User Interface Mockup" src="https://github.com/user-attachments/assets/3c22947b-6811-4bf8-b96c-7d50b361f181" />
 
 # [Half-way Checkpoint Story Board](https://www.figma.com/design/wO7Vow2foTBOjFovl6JjbT/CMPUT301-User-Interface-Mockup?node-id=0-1&p=f&t=P4kLYAtDH5yKhdr3-0)  
-<img width="1152" height="720" alt="Group 8" src="https://github.com/user-attachments/assets/d8fdc9d9-975a-4c85-b3dc-d4a7286d75cf" />
+<img width="1152" height="900" alt="Group 8" src="https://github.com/user-attachments/assets/d8fdc9d9-975a-4c85-b3dc-d4a7286d75cf" />
 
 # [Final Checkpoint Story Board](https://www.figma.com/design/wO7Vow2foTBOjFovl6JjbT/CMPUT301-User-Interface-Mockup?node-id=0-1&p=f&t=P4kLYAtDH5yKhdr3-0)  
-
-<img width="1152" height="720" alt="Group 8" src="https://github.com/user-attachments/assets/07529c72-e775-46a2-b610-c2cfa44d5889" />
+<img width="1152" height="900" alt="Group 8" src="https://github.com/user-attachments/assets/2da85665-f7a4-4ea8-8663-a7e627d936b3" />
