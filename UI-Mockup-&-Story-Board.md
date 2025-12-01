@@ -13,4 +13,5 @@
 <img width="1152" height="720" alt="Group 8" src="https://github.com/user-attachments/assets/d8fdc9d9-975a-4c85-b3dc-d4a7286d75cf" />
 
 # [Final Checkpoint Story Board](https://www.figma.com/design/wO7Vow2foTBOjFovl6JjbT/CMPUT301-User-Interface-Mockup?node-id=0-1&p=f&t=P4kLYAtDH5yKhdr3-0)  
-<img width="7299" height="6708" alt="Group 8" src="https://github.com/user-attachments/assets/eeca79de-1b8e-40a7-a41e-c1ae01ff0077" />
+
+<img width="1152" height="720" alt="Group 8" src="https://github.com/user-attachments/assets/07529c72-e775-46a2-b610-c2cfa44d5889" />
